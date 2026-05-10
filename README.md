@@ -1,7 +1,7 @@
 
   # Skincare Website Frontend
 
-  This is a code bundle for Skincare Website Frontend. The original project is available at https://www.figma.com/design/2EtzRGrG20Lw9olDUVgSUC/Skincare-Website-Frontend.
+  This is a code bundle for Skincare Website Frontend. The original project is available at https://glow-skin-care-website.netlify.app/
 
   ## Running the code
 
